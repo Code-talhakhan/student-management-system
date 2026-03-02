@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Student Dashboard v2</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <header class="main-header">
+            <div class="header-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="header-text">
+                <h1>Student <span>Database</span> Portal</h1>
+                <p>Manage admissions and student records seamlessly.</p>
+            </div>
+        </header>
+
+        <section class="form-section">
+            <div class="card-header">
+                <i class="fas fa-user-plus"></i>
+                <h2>New Student Admission</h2>
+            </div>
+            
+            <form id="studentForm">
+                <div class="form-grid">
+                    <div class="input-box">
+                        <i class="fas fa-user input-icon"></i>
+                        <input required type="text" id="name" placeholder="Full Name" />
+                        <label>Student Name</label>
+                    </div>
+
+                    <div class="input-box">
+                        <i class="fas fa-user-friends input-icon"></i>
+                        <input required type="text" id="father" placeholder="Guardian's Name" />
+                        <label>Father Name</label>
+                    </div>
+
+                    <div class="input-box">
+                        <i class="fas fa-id-card input-icon"></i>
+                        <input required type="number" id="roll_no" placeholder="e.g., 101" />
+                        <label>Roll Number</label>
+                    </div>
+
+                    <div class="input-box">
+                        <i class="fas fa-chalkboard input-icon"></i>
+                        <input required type="text" id="section" placeholder="e.g., A" />
+                        <label>Section</label>
+                    </div>
+                </div>
+
+                <button type="submit" id="submitBtn" class="premium-btn">
+                    <span>Add Student</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </form>
+        </section>
+
+        <section class="data-section">
+            <div class="card-header">
+                <i class="fas fa-list-ul"></i>
+                <h2>Current Students Records</h2>
+            </div>
+            
+            <div class="table-wrapper">
+                <table id="studentTable">
+                    <thead>
+                        <tr>
+                            <th><i class="fas fa-user"></i> Name</th>
+                            <th><i class="fas fa-user-friends"></i> Father's Name</th>
+                            <th><i class="fas fa-id-card"></i> Roll No</th>
+                            <th><i class="fas fa-chalkboard"></i> Section</th>
+                            <th><i class="fas fa-tools"></i> Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <script src="main.mjs"></script>
+</body>
+</html>
